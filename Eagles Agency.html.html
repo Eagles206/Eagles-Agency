@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Delivery Forms</title>
+         <link rel="stylesheet" href="style.css"> 
+    </head>
+    <body>
+<form action="https://formspree.io/f/mnnegqvy" method="POST">
+    <h2>📦 Delivery Details</h2>
+    <p>Please enter the correct information for receiving your order.</p>
+
+    <fieldset>
+        <legend>Recipient Information</legend>
+
+        <div>
+            <label for="fullName">Full Name:</label>
+            <input type="text" id="fullName" name="fullName" required>
+        </div>
+
+        <div>
+            <label for="phoneNumber">Phone Number:</label>
+            <input type="tel" id="phoneNumber" name="phoneNumber" placeholder="+233 " required>
+        </div>
+
+        <div>
+            <label for="email">Email Address:</label>
+            <input type="email" id="email" name="email" placeholder="you@example.com" required>
+        </div>
+    </fieldset>
+
+    <fieldset>
+        <legend>Shipping Address</legend>
+
+        <div>
+            <label for="address1">Street Address Line 1:</label>
+            <input type="text" id="address1" name="address1" placeholder="Street name" required>
+        </div>
+
+        <div>
+            <label for="address2">Street Address Line 2:</label>
+            <input type="text" id="address2" name="address2" placeholder="Apartment, suite, unit, etc. (Optional)">
+        </div>
+
+        <div>
+            <label for="city">City / Town:</label>
+            <input type="text" id="city" name="city" required>
+        </div>
+
+        <div>
+            <label for="state">State / Province / Region:</label>
+            <input type="text" id="state" name="state" required>
+        </div>
+
+        
+       
+    </fieldset>
+
+    <fieldset>
+        <legend>Special Instructions</legend>
+
+        <div>
+            <label for="instructions">Delivery Notes (e.g.,I want 2 pendrives , Leave with neighbor):</label>
+            <textarea id="instructions" name="instructions" rows="4" maxlength="200" placeholder="Max 200 characters"></textarea>
+        </div>
+    </fieldset>
+
+    <button type="submit">Submit</button>
+
+</form>
+</body>
+</html>
